@@ -1,0 +1,101 @@
+/* src/App.css */
+.comments-section {
+  max-width: 620px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.comments-section h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.comment-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.comment-input {
+  flex: 1;
+  padding: 12px 14px;
+  font-size: 14px;
+  border: 2px solid #111;
+  border-radius: 10px;
+  outline: none;
+}
+
+.comment-input::placeholder {
+  color: #777;
+}
+
+.post-button {
+  padding: 0 22px;
+  font-size: 14px;
+  color: #fff;
+  background: #1976d2;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.post-button:hover {
+  background: #1565c0;
+}
+
+.comment {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.avatar {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: bold;
+  background: #1976d2;
+  border-radius: 50%;
+  text-transform: uppercase;
+}
+
+.comment-body {
+  padding: 10px 14px;
+  background: #f0f0f0;
+  border-radius: 12px;
+  max-width: 100%;
+}
+
+.author {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.text {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.like-button {
+  padding: 2px 10px;
+  font-size: 12px;
+  color: #d93025;
+  background: #fff;
+  border: 1px solid #f1c9c6;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.like-button::before {
+  content: "<3 ";
+}
+
+.like-button:hover {
+  background: #fdecea;
+}
